@@ -1,0 +1,2 @@
+Hostname,AuditTimestamp,CPUName,CPUReportedLoad,TotalRAMGB,FreeRAMGB,MemoryFreePercent,DiskDrive,DiskSizeGB,DiskFreeGB,DiskFreePercent 
+Windows Workstatin,2026-12-04T18:35:20.7592822+01:00,Intel(R) Core(TM) i7-6600U CPU @ 2.60GHz,17,7.92,1.07,13.56,C:,237.73,5.07,2.13
