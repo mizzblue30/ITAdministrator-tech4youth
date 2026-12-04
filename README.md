@@ -48,6 +48,28 @@ Learning Objectives
 - User and access management.
 - System availability and performance monitoring.
 - Technical documentation and reporting.
+  
+02. Automated System Performance Audit and Reporting
+
+Status: Completed
+
+A Windows Batch script that automates system performance auditing and generates reports for administrative review.
+
+Features:
+
+- System information collection.
+- Running process inventory.
+- Disk capacity monitoring.
+- Memory usage analysis.
+- CPU information and load monitoring.
+- System uptime reporting.
+- Resource threshold checks.
+- Top resource-consuming processes.
+- Network usage statistics.
+- Automated TXT and CSV report generation.
+- Audit execution logging.
+
+Project Files: "02-Automated-System-Performance-Audit" (./02-Automated-System-Performance-Audit/)
 
 Repository Updates
 
