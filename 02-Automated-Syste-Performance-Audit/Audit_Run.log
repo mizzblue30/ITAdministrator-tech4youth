@@ -1,0 +1,73 @@
+Audit started: Fri 11/27/2026 12:14:47.53
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261127_121447.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261127_121447.csv
+Audit completed: Fri 11/27/2026 12:15:00.50
+Audit started: Fri 11/27/2026 12:17:37.44
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261127_121737.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261127_121737.csv
+Audit completed: Fri 11/27/2026 12:17:48.03
+Audit started: Tue 12/01/2026 18:00:15.13
+Host: Ramatu
+Audit started: Tue 12/01/2026 18:00:41.34
+Host: Ramatu
+Audit started: Wed 12/02/2026 23:15:10.00
+Host: Ramatu
+Audit started: Wed 12/02/2026 23:15:26.38
+Host: Ramatu
+Audit started: Wed 12/02/2026 23:35:14.04 
+Host: Ramatu 
+Audit started: Thu 12/03/2026  0:06:44.24 
+Host: Ramatu 
+Audit started: Thu 12/03/2026  0:09:37.98 
+Host: Ramatu 
+Audit started: Thu 12/03/2026  0:14:14.65 
+Host: Ramatu 
+Audit started: Thu 12/03/2026  0:34:46.59
+Host: Ramatu
+At line:1 char:756
++ ... DiskFreePercent=[math]::Round(100*$d.FreeSpace/$d.Size,2)}} | Export- ...
++                                                                 ~
+An empty pipe element is not allowed.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : EmptyPipeElement
+ 
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_003446.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_003446.csv
+Audit completed: Thu 12/03/2026  0:34:57.05
+Audit started: Thu 12/03/2026  0:53:46.43
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_005346.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_005346.csv
+Audit completed: Thu 12/03/2026  0:53:58.48
+Audit started: Thu 12/03/2026  1:11:44.00
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_011143.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_011143.csv
+Audit completed: Thu 12/03/2026  1:11:56.85
+Audit started: Thu 12/03/2026  1:21:59.19
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_012159.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_012159.csv
+Audit completed: Thu 12/03/2026  1:22:10.94
+Audit started: Thu 12/03/2026 12:50:44.18
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_125044.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_125044.csv
+Audit completed: Thu 12/03/2026 12:50:56.37
+Audit started: Thu 12/03/2026 13:00:12.68
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261203_130012.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261203_130012.csv
+Audit completed: Thu 12/03/2026 13:00:23.85
+Audit started: Fri 12/04/2026 18:29:45.75
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261204_182945.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261204_182945.csv
+Audit completed: Fri 12/04/2026 18:30:04.37
+Audit started: Fri 12/04/2026 18:35:06.60
+Host: Ramatu
+Report created: C:\ITAutomation\Reports\Ramatu_Performance_20261204_183506.txt
+CSV created: C:\ITAutomation\Reports\Ramatu_Metrics_20261204_183506.csv
+Audit completed: Fri 12/04/2026 18:35:22.19
