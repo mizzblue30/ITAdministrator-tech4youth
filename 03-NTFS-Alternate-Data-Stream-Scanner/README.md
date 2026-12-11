@@ -103,6 +103,6 @@ The skipped-items log is saved to:
 * HTML report generation.
 
 **10. Learning Outcome**
-This project provided practical experience in understanding NTFS Alternate Data Streams, automating file-system inspections, handling access restrictions, and generating reports that communicate security findings and scanning limitations
+
 
 This project provided practical experience in understanding NTFS Alternate Data Streams, automating file-system inspections, handling access restrictions, and generating reports that communicate security findings and scanning limitations.
