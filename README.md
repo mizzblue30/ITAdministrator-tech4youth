@@ -28,7 +28,7 @@ Status: Completed
 
 An automated Windows administration dashboard developed using Batch scripting and PowerShell.
 
-Features:
+**Features:**
 
 - System performance auditing.
 - Local network discovery.
@@ -38,7 +38,7 @@ Features:
 - Remote device administration functions (subject to further testing).
 - Administrator operations logging.
 
-Project Files: "01-Windows-System-Administrator-Dashboard" (01-Windows-System-Administrator-Dashboard/)
+**Project Files:** [01-Windows-System-Administrator-Dashboard](01-Windows-System-Administrator-Dashboard/)
 
 Learning Objectives
 
@@ -55,7 +55,7 @@ Status: Completed
 
 A Windows Batch script that automates system performance auditing and generates reports for administrative review.
 
-Features:
+**Features:**
 
 - System information collection.
 - Running process inventory.
@@ -69,7 +69,7 @@ Features:
 - Automated TXT and CSV report generation.
 - Audit execution logging.
 
-Project Files: "02-Automated-System-Performance-Audit" (./02-Automated-System-Performance-Audit/)
+**Project Files:** [02-Automated-System-Performance-Audit](./02-Automated-System-Performance-Audit/)
 
 **3. NTFS Alternate Data Stream (ADS) Scanner**
 
@@ -79,7 +79,7 @@ A Windows-based scanner developed using Batch scripting and PowerShell to inspec
 
 The tool identifies named alternate data streams, records items that could not be inspected, and generates an HTML report for review.
 
-Features:
+**Features:**
 
 * Recursive directory scanning.
 * NTFS Alternate Data Stream inspection.
@@ -93,7 +93,26 @@ Features:
 
 Testing Note: During testing, no named ADS were detected in accessible files. However, 99 items could not be inspected, resulting in an incomplete scan. The findings do not establish that the system is malware-free.
 
-Project Files: "03-NTFS-Alternate-Data-Stream-Scanner" (./03-NTFS-Alternate-Data-Stream-Scanner/)
+**Project Files:** [03-NTFS-Alternate-Data-Stream-Scanner](./03-NTFS-Alternate-Data-Stream-Scanner/)
+
+## 04. Local Administrators Watchdog
+
+**Status:** Completed
+
+A Windows Batch script that audits the local Administrators group to detect unauthorized privilege escalation.
+
+**Features:**
+
+* Reads current members of the local Administrators group.
+* Creates an approved baseline list on the first run.
+* Detects administrators that are not on the approved list.
+* Detects approved administrators that were removed.
+* Colour-coded status: BASELINE CREATED, OK, ALERT, CHANGED.
+* Automated text report and run history log.
+
+**Testing Note:** The script was tested by adding a temporary account to the Administrators group. It raised an ALERT naming the account, and returned to OK once the account was deleted. The approved list is a plain text file, so it must be protected in real use.
+
+**Project Files:** [04-Local-Administrators-Watchdog](./04-Local-Administrators-Watchdog/)
 
 Repository Updates
 
