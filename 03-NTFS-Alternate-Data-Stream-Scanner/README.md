@@ -1,10 +1,10 @@
-Project 03: NTFS Alternate Data Stream (ADS) Scanner
+**Project 03: NTFS Alternate Data Stream (ADS) Scanner**
 
 Status: Completed
 Platform: Windows 11
 Tools: Windows Batch Scripting, PowerShell, HTML
 
-1. Project Overview
+**1. Project Overview**
 
 This project involves developing a Windows-based scanner to inspect selected directories for NTFS Alternate Data Streams (ADS).
 
@@ -12,7 +12,7 @@ Alternate Data Streams are a feature of the NTFS file system that allows additio
 
 The scanner combines Batch scripting and PowerShell to inspect files, identify named alternate data streams, record items that could not be inspected, and generate an HTML report.
 
-2. Scan Locations
+**2. Scan Locations**
 
 The scanner examines the following directories:
 
@@ -20,7 +20,7 @@ The scanner examines the following directories:
 * "C:\ProgramData"
 * "C:\Windows\Temp"
 
-3. Key Features
+**3. Key Features**
 
 * Recursive directory scanning.
 * NTFS Alternate Data Stream enumeration.
@@ -32,7 +32,7 @@ The scanner examines the following directories:
 * Automatic HTML security report generation.
 * Colour-coded scan status.
 
-4. Scan Status Classification
+**4. Scan Status Classification**
 
 The scanner uses three main status classifications:
 
@@ -42,7 +42,7 @@ INCOMPLETE| No named ADS detected in accessible files, but some items could not 
 WARNING| Named alternate data streams were detected and require investigation.
 ERROR| PowerShell encountered an execution error.
 
-5. Scan Results
+**5. Scan Results**
 
 During testing on a Windows 11 system:
 
@@ -56,7 +56,7 @@ INCOMPLETE – NO FINDINGS IN ACCESSIBLE FILES
 
 This result means that no named ADS were found in the files successfully inspected. The skipped items were not verified.
 
-6. Project Structure
+**6. Project Structure**
 
 03-NTFS-Alternate-Data-Stream-Scanner/
 │
@@ -68,7 +68,7 @@ This result means that no named ADS were found in the files successfully inspect
     ├── HTML-Report.png
     └── Skipped-Items.png
 
-7. How to Run
+**7. How to Run**
 
 1. Download or clone this repository.
 2. Open the project folder.
@@ -84,7 +84,7 @@ The skipped-items log is saved to:
 
 "C:\ITAutomation\Reports\ADS_Errors.tmp"
 
-8. Limitations
+**8. Limitations**
 
 * Some protected Windows directories and application files may not be accessible during scanning.
 * Skipped items are not inspected and therefore cannot be treated as clean.
@@ -92,7 +92,7 @@ The skipped-items log is saved to:
 * The scanner is an inspection and reporting tool, not a complete malware detection solution.
 * The scan does not guarantee that a system is malware-free.
 
-9. Skills Demonstrated
+**9. Skills Demonstrated**
 
 * Windows system administration.
 * Batch scripting.
@@ -102,6 +102,7 @@ The skipped-items log is saved to:
 * Error handling and reporting.
 * HTML report generation.
 
-10. Learning Outcome
+**10. Learning Outcome**
+This project provided practical experience in understanding NTFS Alternate Data Streams, automating file-system inspections, handling access restrictions, and generating reports that communicate security findings and scanning limitations
 
 This project provided practical experience in understanding NTFS Alternate Data Streams, automating file-system inspections, handling access restrictions, and generating reports that communicate security findings and scanning limitations.
