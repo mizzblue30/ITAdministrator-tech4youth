@@ -22,7 +22,7 @@ Tools & Technologies
 
 Projects
 
-01. Windows System Administrator Dashboard
+**01. Windows System Administrator Dashboard**
 
 Status: Completed
 
@@ -49,7 +49,7 @@ Learning Objectives
 - System availability and performance monitoring.
 - Technical documentation and reporting.
   
-02. Automated System Performance Audit and Reporting
+**02. Automated System Performance Audit and Reporting**
 
 Status: Completed
 
@@ -70,6 +70,30 @@ Features:
 - Audit execution logging.
 
 Project Files: "02-Automated-System-Performance-Audit" (./02-Automated-System-Performance-Audit/)
+
+**3. NTFS Alternate Data Stream (ADS) Scanner**
+
+Status: Completed
+
+A Windows-based scanner developed using Batch scripting and PowerShell to inspect selected directories for NTFS Alternate Data Streams (ADS).
+
+The tool identifies named alternate data streams, records items that could not be inspected, and generates an HTML report for review.
+
+Features:
+
+* Recursive directory scanning.
+* NTFS Alternate Data Stream inspection.
+* Filtering of selected standard and known streams.
+* Identification of named ADS for further investigation.
+* Flagging of streams exceeding 2,000 bytes for review.
+* Error handling for inaccessible files and folders.
+* Skipped-items logging.
+* Automated HTML security report generation.
+* Colour-coded scan status.
+
+Testing Note: During testing, no named ADS were detected in accessible files. However, 99 items could not be inspected, resulting in an incomplete scan. The findings do not establish that the system is malware-free.
+
+Project Files: "03-NTFS-Alternate-Data-Stream-Scanner" (./03-NTFS-Alternate-Data-Stream-Scanner/)
 
 Repository Updates
 
